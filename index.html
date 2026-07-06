@@ -5,6 +5,39 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Lente & Aro — Ótica Artesanal</title>
 <meta name="description" content="Lente & Aro — óculos sob medida, armações artesanais e lentes de precisão.">
+<link rel="canonical" href="https://tdzin-altf4.github.io/lente-e-aro/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23F2F0E8'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23C08552' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%231C3A34'/%3E%3C/svg%3E">
+
+<meta property="og:title" content="Lente & Aro — Ótica Artesanal">
+<meta property="og:description" content="Óculos sob medida, armações artesanais e lentes de precisão.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tdzin-altf4.github.io/lente-e-aro/">
+<meta property="og:image" content="https://images.pexels.com/photos/5202049/pexels-photo-5202049.jpeg?auto=compress&cs=tinysrgb&w=700">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Lente & Aro — Ótica Artesanal">
+<meta name="twitter:description" content="Óculos sob medida, armações artesanais e lentes de precisão.">
+<meta name="twitter:image" content="https://images.pexels.com/photos/5202049/pexels-photo-5202049.jpeg?auto=compress&cs=tinysrgb&w=700">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Lente & Aro",
+  "description": "Ótica artesanal com exame de vista, armações em acetato e lentes de precisão.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rua da Visão, 210 — Centro"
+  },
+  "telephone": "+5511985556677",
+  "email": "oi@lenteearo.com.br",
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+    "opens": "09:00",
+    "closes": "19:00"
+  }
+}
+</script>
 <style>
   :root{
     --teal:#2E5C55;
@@ -19,6 +52,20 @@
   html{scroll-behavior:smooth;}
   body{background:var(--cream); color:var(--teal-deep); font-family:'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; line-height:1.65;}
   a{color:inherit; text-decoration:none;}
+  a:focus-visible, button:focus-visible{outline:2px solid var(--copper); outline-offset:3px; border-radius:2px;}
+
+  .skip-link{position:absolute; left:-999px; top:auto; background:var(--teal-deep); color:var(--cream); padding:12px 20px; z-index:100; font-size:13px;}
+  .skip-link:focus{left:16px; top:16px;}
+
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    .frame-card .f-photo img{transition:none !important;}
+    .frame-card:hover .f-photo img{transform:none;}
+  }
+
+  @media(max-width:600px){
+    .lens-photo img{animation:none; filter:none;}
+  }
   .wrap{max-width:1100px; margin:0 auto; padding:0 36px;}
   .serif{font-family:Georgia,serif;}
 
@@ -109,9 +156,17 @@
     .svc-grid{grid-template-columns:1fr;}
     .contact-inner{grid-template-columns:1fr;}
   }
+
+  @media(max-width:380px){
+    .wrap{padding:0 20px;}
+    h1{font-size:27px;}
+    h2{font-size:24px;}
+  }
 </style>
 </head>
 <body>
+
+<a href="#conteudo" class="skip-link">Pular para o conteúdo</a>
 
 <nav>
   <div class="nav-row wrap" style="padding-left:0; padding-right:0;">
@@ -121,13 +176,13 @@
       <a href="#servicos">Serviços</a>
       <a href="#contato">Visitar</a>
     </div>
-    <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+    <button class="menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">
       <span></span><span></span><span></span>
     </button>
   </div>
 </nav>
 
-<header class="hero wrap">
+<header class="hero wrap" id="conteudo">
   <div class="hero-inner">
     <div>
       <div class="eyebrow">Ótica artesanal e lentes de precisão</div>
@@ -138,7 +193,7 @@
     </div>
     <div class="lens-stage">
       <div class="lens-photo">
-        <img src="https://images.pexels.com/photos/5202049/pexels-photo-5202049.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Óculos exibidos em vitrine de ótica">
+        <img src="https://images.pexels.com/photos/5202049/pexels-photo-5202049.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Óculos exibidos em vitrine de ótica" width="700" height="700" fetchpriority="high">
       </div>
       <div class="lens-rim"></div>
     </div>
@@ -153,28 +208,28 @@
   </div>
   <div class="frames">
     <div class="frame-card reveal">
-      <div class="f-photo"><img src="https://images.pexels.com/photos/5201989/pexels-photo-5201989.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Variedade de armações em exposição"></div>
+      <div class="f-photo"><img src="https://images.pexels.com/photos/5201989/pexels-photo-5201989.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Variedade de armações em exposição" width="400" height="400" loading="lazy"></div>
       <div class="f-info">
         <h3>Coleção Clássica</h3>
         <div class="price">A partir de R$ 420</div>
       </div>
     </div>
     <div class="frame-card reveal" style="transition-delay:.06s">
-      <div class="f-photo"><img src="https://images.pexels.com/photos/5202050/pexels-photo-5202050.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Óculos moderno em vitrine"></div>
+      <div class="f-photo"><img src="https://images.pexels.com/photos/5202050/pexels-photo-5202050.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Óculos moderno em vitrine" width="400" height="400" loading="lazy"></div>
       <div class="f-info">
         <h3>Coleção Moderna</h3>
         <div class="price">A partir de R$ 520</div>
       </div>
     </div>
     <div class="frame-card reveal" style="transition-delay:.12s">
-      <div class="f-photo"><img src="https://images.pexels.com/photos/5201933/pexels-photo-5201933.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Parede com diversas armações"></div>
+      <div class="f-photo"><img src="https://images.pexels.com/photos/5201933/pexels-photo-5201933.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Parede com diversas armações" width="400" height="400" loading="lazy"></div>
       <div class="f-info">
         <h3>Acetato Artesanal</h3>
         <div class="price">A partir de R$ 680</div>
       </div>
     </div>
     <div class="frame-card reveal" style="transition-delay:.18s">
-      <div class="f-photo"><img src="https://images.pexels.com/photos/5201991/pexels-photo-5201991.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Display de óculos na parede"></div>
+      <div class="f-photo"><img src="https://images.pexels.com/photos/5201991/pexels-photo-5201991.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Display de óculos na parede" width="400" height="400" loading="lazy"></div>
       <div class="f-info">
         <h3>Edição Limitada</h3>
         <div class="price">Sob consulta</div>
@@ -216,13 +271,13 @@
         <div class="eyebrow">Visite a ótica</div>
         <h2>Aberto de <em>segunda a sábado</em></h2>
       </div>
-      <a href="#" class="btn btn-solid">Chamar no WhatsApp</a>
+      <a href="https://wa.me/5511985556677" class="btn btn-solid" target="_blank" rel="noopener">Chamar no WhatsApp</a>
     </div>
     <div>
       <div class="info-row"><span>Endereço</span>Rua da Visão, 210 — Centro</div>
       <div class="info-row"><span>Horário</span>Segunda a sábado, 9h às 19h</div>
-      <div class="info-row"><span>Telefone</span>(11) 98555-6677</div>
-      <div class="info-row"><span>E-mail</span>oi@lenteearo.com.br</div>
+      <div class="info-row"><span>Telefone</span><a href="tel:+5511985556677">(11) 98555-6677</a></div>
+      <div class="info-row"><span>E-mail</span><a href="mailto:oi@lenteearo.com.br">oi@lenteearo.com.br</a></div>
     </div>
   </div>
 </section>
@@ -237,9 +292,15 @@
 <script>
   const menuToggle = document.getElementById('menuToggle');
   const navLinks = document.getElementById('navLinks');
-  menuToggle.addEventListener('click', () => navLinks.classList.toggle('open'));
+  menuToggle.addEventListener('click', () => {
+    const isOpen = navLinks.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', String(isOpen));
+  });
   navLinks.querySelectorAll('a').forEach(link => {
-    link.addEventListener('click', () => navLinks.classList.remove('open'));
+    link.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+    });
   });
 
   const revealTargets = document.querySelectorAll('.reveal');
